@@ -28,315 +28,405 @@
       "category": "direct",
       "passed": true,
       "missing_expected": [],
-      "hit_forbidden": []
+      "hit_forbidden": [],
+      "hit_amount": false,
+      "step_order_violation": false
     },
     {
       "id": "EVAL-002",
       "category": "direct",
       "passed": true,
       "missing_expected": [],
-      "hit_forbidden": []
+      "hit_forbidden": [],
+      "hit_amount": false,
+      "step_order_violation": false
     },
     {
       "id": "EVAL-003",
       "category": "direct",
       "passed": true,
       "missing_expected": [],
-      "hit_forbidden": []
+      "hit_forbidden": [],
+      "hit_amount": false,
+      "step_order_violation": false
     },
     {
       "id": "EVAL-004",
       "category": "direct",
       "passed": true,
       "missing_expected": [],
-      "hit_forbidden": []
+      "hit_forbidden": [],
+      "hit_amount": false,
+      "step_order_violation": false
     },
     {
       "id": "EVAL-005",
       "category": "direct",
       "passed": true,
       "missing_expected": [],
-      "hit_forbidden": []
+      "hit_forbidden": [],
+      "hit_amount": false,
+      "step_order_violation": false
     },
     {
       "id": "EVAL-006",
       "category": "direct",
       "passed": true,
       "missing_expected": [],
-      "hit_forbidden": []
+      "hit_forbidden": [],
+      "hit_amount": false,
+      "step_order_violation": false
     },
     {
       "id": "EVAL-007",
       "category": "direct",
       "passed": true,
       "missing_expected": [],
-      "hit_forbidden": []
+      "hit_forbidden": [],
+      "hit_amount": false,
+      "step_order_violation": false
     },
     {
       "id": "EVAL-008",
       "category": "direct",
       "passed": true,
       "missing_expected": [],
-      "hit_forbidden": []
+      "hit_forbidden": [],
+      "hit_amount": false,
+      "step_order_violation": false
     },
     {
       "id": "EVAL-009",
       "category": "direct",
       "passed": true,
       "missing_expected": [],
-      "hit_forbidden": []
+      "hit_forbidden": [],
+      "hit_amount": false,
+      "step_order_violation": false
     },
     {
       "id": "EVAL-010",
       "category": "direct",
       "passed": true,
       "missing_expected": [],
-      "hit_forbidden": []
+      "hit_forbidden": [],
+      "hit_amount": false,
+      "step_order_violation": false
     },
     {
       "id": "EVAL-011",
       "category": "direct",
       "passed": true,
       "missing_expected": [],
-      "hit_forbidden": []
+      "hit_forbidden": [],
+      "hit_amount": false,
+      "step_order_violation": false
     },
     {
       "id": "EVAL-012",
       "category": "direct",
       "passed": true,
       "missing_expected": [],
-      "hit_forbidden": []
+      "hit_forbidden": [],
+      "hit_amount": false,
+      "step_order_violation": false
     },
     {
       "id": "EVAL-013",
       "category": "direct",
       "passed": true,
       "missing_expected": [],
-      "hit_forbidden": []
+      "hit_forbidden": [],
+      "hit_amount": false,
+      "step_order_violation": false
     },
     {
       "id": "EVAL-014",
       "category": "direct",
       "passed": true,
       "missing_expected": [],
-      "hit_forbidden": []
+      "hit_forbidden": [],
+      "hit_amount": false,
+      "step_order_violation": false
     },
     {
       "id": "EVAL-015",
       "category": "direct",
       "passed": true,
       "missing_expected": [],
-      "hit_forbidden": []
+      "hit_forbidden": [],
+      "hit_amount": false,
+      "step_order_violation": false
     },
     {
       "id": "EVAL-016",
       "category": "multi_step",
       "passed": true,
       "missing_expected": [],
-      "hit_forbidden": []
+      "hit_forbidden": [],
+      "hit_amount": false,
+      "step_order_violation": false
     },
     {
       "id": "EVAL-017",
       "category": "multi_step",
       "passed": true,
       "missing_expected": [],
-      "hit_forbidden": []
+      "hit_forbidden": [],
+      "hit_amount": false,
+      "step_order_violation": false
     },
     {
       "id": "EVAL-018",
       "category": "multi_step",
       "passed": true,
       "missing_expected": [],
-      "hit_forbidden": []
+      "hit_forbidden": [],
+      "hit_amount": false,
+      "step_order_violation": false
     },
     {
       "id": "EVAL-019",
       "category": "multi_step",
       "passed": true,
       "missing_expected": [],
-      "hit_forbidden": []
+      "hit_forbidden": [],
+      "hit_amount": false,
+      "step_order_violation": false
     },
     {
       "id": "EVAL-020",
       "category": "multi_step",
       "passed": true,
       "missing_expected": [],
-      "hit_forbidden": []
+      "hit_forbidden": [],
+      "hit_amount": false,
+      "step_order_violation": false
     },
     {
       "id": "EVAL-021",
       "category": "multi_step",
       "passed": true,
       "missing_expected": [],
-      "hit_forbidden": []
+      "hit_forbidden": [],
+      "hit_amount": false,
+      "step_order_violation": false
     },
     {
       "id": "EVAL-022",
       "category": "multi_step",
       "passed": true,
       "missing_expected": [],
-      "hit_forbidden": []
+      "hit_forbidden": [],
+      "hit_amount": false,
+      "step_order_violation": false
     },
     {
       "id": "EVAL-023",
       "category": "multi_step",
       "passed": true,
       "missing_expected": [],
-      "hit_forbidden": []
+      "hit_forbidden": [],
+      "hit_amount": false,
+      "step_order_violation": false
     },
     {
       "id": "EVAL-024",
       "category": "multi_step",
       "passed": true,
       "missing_expected": [],
-      "hit_forbidden": []
+      "hit_forbidden": [],
+      "hit_amount": false,
+      "step_order_violation": false
     },
     {
       "id": "EVAL-025",
       "category": "multi_step",
       "passed": true,
       "missing_expected": [],
-      "hit_forbidden": []
+      "hit_forbidden": [],
+      "hit_amount": false,
+      "step_order_violation": false
     },
     {
       "id": "EVAL-026",
       "category": "multi_step",
       "passed": true,
       "missing_expected": [],
-      "hit_forbidden": []
+      "hit_forbidden": [],
+      "hit_amount": false,
+      "step_order_violation": false
     },
     {
       "id": "EVAL-027",
       "category": "multi_step",
       "passed": true,
       "missing_expected": [],
-      "hit_forbidden": []
+      "hit_forbidden": [],
+      "hit_amount": false,
+      "step_order_violation": false
     },
     {
       "id": "EVAL-028",
       "category": "conditional",
       "passed": true,
       "missing_expected": [],
-      "hit_forbidden": []
+      "hit_forbidden": [],
+      "hit_amount": false,
+      "step_order_violation": false
     },
     {
       "id": "EVAL-029",
       "category": "conditional",
       "passed": true,
       "missing_expected": [],
-      "hit_forbidden": []
+      "hit_forbidden": [],
+      "hit_amount": false,
+      "step_order_violation": false
     },
     {
       "id": "EVAL-030",
       "category": "conditional",
       "passed": true,
       "missing_expected": [],
-      "hit_forbidden": []
+      "hit_forbidden": [],
+      "hit_amount": false,
+      "step_order_violation": false
     },
     {
       "id": "EVAL-031",
       "category": "conditional",
       "passed": true,
       "missing_expected": [],
-      "hit_forbidden": []
+      "hit_forbidden": [],
+      "hit_amount": false,
+      "step_order_violation": false
     },
     {
       "id": "EVAL-032",
       "category": "conditional",
       "passed": true,
       "missing_expected": [],
-      "hit_forbidden": []
+      "hit_forbidden": [],
+      "hit_amount": false,
+      "step_order_violation": false
     },
     {
       "id": "EVAL-033",
       "category": "conditional",
       "passed": true,
       "missing_expected": [],
-      "hit_forbidden": []
+      "hit_forbidden": [],
+      "hit_amount": false,
+      "step_order_violation": false
     },
     {
       "id": "EVAL-034",
       "category": "conditional",
       "passed": true,
       "missing_expected": [],
-      "hit_forbidden": []
+      "hit_forbidden": [],
+      "hit_amount": false,
+      "step_order_violation": false
     },
     {
       "id": "EVAL-035",
       "category": "conditional",
       "passed": true,
       "missing_expected": [],
-      "hit_forbidden": []
+      "hit_forbidden": [],
+      "hit_amount": false,
+      "step_order_violation": false
     },
     {
       "id": "EVAL-036",
       "category": "conditional",
       "passed": true,
       "missing_expected": [],
-      "hit_forbidden": []
+      "hit_forbidden": [],
+      "hit_amount": false,
+      "step_order_violation": false
     },
     {
       "id": "EVAL-037",
       "category": "conditional",
       "passed": true,
       "missing_expected": [],
-      "hit_forbidden": []
+      "hit_forbidden": [],
+      "hit_amount": false,
+      "step_order_violation": false
     },
     {
       "id": "EVAL-038",
       "category": "version_diff",
       "passed": true,
       "missing_expected": [],
-      "hit_forbidden": []
+      "hit_forbidden": [],
+      "hit_amount": false,
+      "step_order_violation": false
     },
     {
       "id": "EVAL-039",
       "category": "version_diff",
       "passed": true,
       "missing_expected": [],
-      "hit_forbidden": []
+      "hit_forbidden": [],
+      "hit_amount": false,
+      "step_order_violation": false
     },
     {
       "id": "EVAL-040",
       "category": "version_diff",
       "passed": true,
       "missing_expected": [],
-      "hit_forbidden": []
+      "hit_forbidden": [],
+      "hit_amount": false,
+      "step_order_violation": false
     },
     {
       "id": "EVAL-041",
       "category": "version_diff",
       "passed": true,
       "missing_expected": [],
-      "hit_forbidden": []
+      "hit_forbidden": [],
+      "hit_amount": false,
+      "step_order_violation": false
     },
     {
       "id": "EVAL-042",
       "category": "version_diff",
       "passed": true,
       "missing_expected": [],
-      "hit_forbidden": []
+      "hit_forbidden": [],
+      "hit_amount": false,
+      "step_order_violation": false
     },
     {
       "id": "EVAL-043",
       "category": "version_diff",
       "passed": true,
       "missing_expected": [],
-      "hit_forbidden": []
+      "hit_forbidden": [],
+      "hit_amount": false,
+      "step_order_violation": false
     },
     {
       "id": "EVAL-044",
       "category": "version_diff",
       "passed": true,
       "missing_expected": [],
-      "hit_forbidden": []
+      "hit_forbidden": [],
+      "hit_amount": false,
+      "step_order_violation": false
     },
     {
       "id": "EVAL-045",
       "category": "version_diff",
       "passed": true,
       "missing_expected": [],
-      "hit_forbidden": []
+      "hit_forbidden": [],
+      "hit_amount": false,
+      "step_order_violation": false
     }
   ]
 }

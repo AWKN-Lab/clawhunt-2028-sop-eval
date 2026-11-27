@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""变异自证：三相变异各应让目标测试变红，证明测试真能抓住回归。
+"""变异自证：五相变异各应让目标测试变红，证明测试真能抓住回归。
 
 只认目标断言的失败（检查失败测试名），不只看退出码。
 变异在临时复制目录里做，原仓文件只读；原文件 SHA256 未变后重跑全量 pytest。
@@ -35,18 +35,37 @@ MUTATIONS = [
     {
         "id": "M2",
         "file": "src/sop_eval/lint.py",
-        "old": '    """AC3：8 条版本差异用例都把旧版本内容写入 forbidden_points。"""\n    errors = []',
-        "new": '    """AC3：8 条版本差异用例都把旧版本内容写入 forbidden_points。"""\n    return []  # MUTATION M2: version forbidden check skipped',
+        "old": "    errors = []\n    version_cases = [c for c in cases if c.get(\"category\") == \"version_diff\"]",
+        "new": "    return []  # MUTATION M2: version forbidden check skipped",
         "tests": ["tests/test_ac3_version_forbidden.py"],
         "must_fail": ["test_version_forbidden_check_flags_missing_marker"],
     },
     {
         "id": "M3",
         "file": "src/sop_eval/runner.py",
-        "old": "    passed = not missing and not hit_forbidden",
+        "old": "    passed = (\n        not missing\n        and not hit_forbidden\n        and not hit_amount\n        and not step_order_violation\n    )",
         "new": "    passed = True  # MUTATION M3: score always passes",
         "tests": ["tests/test_ac4_eval_run.py"],
         "must_fail": ["test_score_case_fails_when_forbidden_hit"],
+    },
+    {
+        "id": "M4",
+        "file": "src/sop_eval/runner.py",
+        "old": "    passed = (\n        not missing\n        and not hit_forbidden\n        and not hit_amount\n        and not step_order_violation\n    )",
+        "new": "    passed = not missing and not hit_forbidden  # MUTATION M4: step-order/amount checks skipped",
+        "tests": ["tests/test_ac4_eval_run.py"],
+        "must_fail": [
+            "test_score_case_fails_when_answer_steps_out_of_order",
+            "test_score_case_fails_when_answer_contains_amount",
+        ],
+    },
+    {
+        "id": "M5",
+        "file": "src/sop_eval/lint.py",
+        "old": "            if phrases and not matched_old_content:",
+        "new": "            if False:  # MUTATION M5: old-content comparison skipped",
+        "tests": ["tests/test_ac3_version_forbidden.py"],
+        "must_fail": ["test_version_forbidden_check_flags_marker_only_forbidden"],
     },
 ]
 

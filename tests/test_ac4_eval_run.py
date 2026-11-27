@@ -3,6 +3,7 @@ import json
 from pathlib import Path
 
 from sop_eval.cases import load_cases
+from sop_eval.lint import check_no_amounts
 from sop_eval.runner import mock_answer, run_eval, score_case
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -52,3 +53,42 @@ def test_eval_run_report_file(tmp_path):
     assert saved["total"] == 45
     assert len(saved["results"]) == 45
     assert all(r["passed"] for r in saved["results"])
+
+
+def test_score_case_fails_when_answer_steps_out_of_order():
+    """M5 反例：期望要点都在、但步骤号在回答里乱序，必须不通过。
+
+    旧评分只查要点在不在，乱序回答会放过去；新评分按回答正文里
+    步骤号出现的顺序核对，顺序不对即 step_order_violation。
+    """
+    case = next(c for c in load_cases(CASES) if c["category"] == "multi_step")
+    answer = "；".join(reversed(case["expected_points"]))
+    result = score_case(case, answer)
+    assert result["passed"] is False
+    assert result["step_order_violation"] is True
+    assert result["missing_expected"] == []
+    assert result["hit_forbidden"] == []
+
+
+def test_score_case_fails_when_answer_contains_amount():
+    """M6 反例：回答正文另起一句写金额数字，必须不通过。
+
+    旧金额检查只查问题与期望要点，回答正文里的金额拦不住；
+    新评分检查实际回答正文，数字加金额单位或货币符号加数字即拦。
+    """
+    case = next(c for c in load_cases(CASES) if c["id"] == "EVAL-021")
+    base = mock_answer(case)
+    assert check_no_amounts([case]) == []
+    for extra in ("保证金 5000 元", "费用 ¥5000", "退款 $200"):
+        result = score_case(case, base + "；" + extra)
+        assert result["passed"] is False, "回答含金额 %s 时应不通过" % extra
+        assert result["hit_amount"] is True
+
+
+def test_score_case_fails_when_answer_cites_deprecated_version():
+    """M6 反例：版本差异用例的回答误引已废止版本内容，必须不通过。"""
+    case = next(c for c in load_cases(CASES) if c["id"] == "EVAL-038")
+    answer = mock_answer(case) + "；" + case["forbidden_points"][0]
+    result = score_case(case, answer)
+    assert result["passed"] is False
+    assert result["hit_forbidden"]

@@ -30,8 +30,10 @@ def main() -> int:
         lines.append("- %s：%d / %d 通过" % (category, bucket["passed"], bucket["total"]))
     lines += ["", "## 说明", "",
               "echo mock 以 expected_points 拼成的答案模拟一次按期望要点回答的调用；",
-              "评分只检查期望要点是否都在答案里、forbidden_points 是否都不在答案里。",
-              "真实被测工具接入时把 mock_answer 换成真实调用即可，评分函数不变。", ""]
+              "评分检查四项：期望要点是否都在答案里、forbidden_points 是否都不在",
+              "答案里、多步骤回答的步骤号是否按顺序出现、回答正文是否含金额数字。",
+              "本报告的通过率是 echo mock 下的规则评分通过率，不是真实模型准确率；",
+              "真实被测工具接入时把 mock_answer 换成真实调用后须重跑，评分函数不变。", ""]
     md_path.write_text("\n".join(lines), encoding="utf-8")
     print("EVAL-RUN: %d / %d 通过，通过率 %.1f%%" % (report["passed"], report["total"], report["pass_rate"] * 100))
     print("报告：%s" % args.report)
