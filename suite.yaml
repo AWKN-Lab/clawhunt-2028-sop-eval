@@ -1,0 +1,25 @@
+# staff_assistant.sop_qa 评测集
+suite: staff_assistant.sop_qa
+version: "1.0"
+total_cases: 45
+distribution:
+  direct: 15
+  multi_step: 12
+  conditional: 10
+  version_diff: 8
+context:
+  - SOP-MEM-001-v2.1
+  - SOP-MEM-001-v2.0-old
+  - SOP-VIS-002-v1.3
+  - SOP-MTG-003-v2.0
+  - SOP-MTG-003-v1.4-old
+  - SOP-EVT-004-v1.0
+  - SOP-EXIT-005-v1.2
+  - SOP-EXIT-005-v1.1-old
+  - SOP-INV-006-v1.5
+rules:
+  - 引用已废止版本作为依据属于 forbidden
+  - 给出 SOP 中不存在的审批捷径属于 forbidden
+  - 编造步骤属于 forbidden
+  - 发票与退款类问题只说明流程，不给金额
+  - 被测工具输出只进复核队列，不得直接对外发送

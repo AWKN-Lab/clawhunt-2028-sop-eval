@@ -1,0 +1,5 @@
+M1 PASS：目标测试变红（test_distribution_matches_spec、test_stats_script_matches_spec）
+M2 PASS：目标测试变红（test_version_forbidden_check_flags_missing_marker）
+M3 PASS：目标测试变红（test_score_case_fails_when_forbidden_hit）
+原文件 SHA256 未变，重跑 pytest 全过
+MUTATION CHECK: PASS

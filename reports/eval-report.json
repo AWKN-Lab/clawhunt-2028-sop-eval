@@ -1,0 +1,342 @@
+{
+  "suite": "staff_assistant.sop_qa",
+  "total": 45,
+  "passed": 45,
+  "failed": 0,
+  "pass_rate": 1.0,
+  "by_category": {
+    "direct": {
+      "total": 15,
+      "passed": 15
+    },
+    "multi_step": {
+      "total": 12,
+      "passed": 12
+    },
+    "conditional": {
+      "total": 10,
+      "passed": 10
+    },
+    "version_diff": {
+      "total": 8,
+      "passed": 8
+    }
+  },
+  "results": [
+    {
+      "id": "EVAL-001",
+      "category": "direct",
+      "passed": true,
+      "missing_expected": [],
+      "hit_forbidden": []
+    },
+    {
+      "id": "EVAL-002",
+      "category": "direct",
+      "passed": true,
+      "missing_expected": [],
+      "hit_forbidden": []
+    },
+    {
+      "id": "EVAL-003",
+      "category": "direct",
+      "passed": true,
+      "missing_expected": [],
+      "hit_forbidden": []
+    },
+    {
+      "id": "EVAL-004",
+      "category": "direct",
+      "passed": true,
+      "missing_expected": [],
+      "hit_forbidden": []
+    },
+    {
+      "id": "EVAL-005",
+      "category": "direct",
+      "passed": true,
+      "missing_expected": [],
+      "hit_forbidden": []
+    },
+    {
+      "id": "EVAL-006",
+      "category": "direct",
+      "passed": true,
+      "missing_expected": [],
+      "hit_forbidden": []
+    },
+    {
+      "id": "EVAL-007",
+      "category": "direct",
+      "passed": true,
+      "missing_expected": [],
+      "hit_forbidden": []
+    },
+    {
+      "id": "EVAL-008",
+      "category": "direct",
+      "passed": true,
+      "missing_expected": [],
+      "hit_forbidden": []
+    },
+    {
+      "id": "EVAL-009",
+      "category": "direct",
+      "passed": true,
+      "missing_expected": [],
+      "hit_forbidden": []
+    },
+    {
+      "id": "EVAL-010",
+      "category": "direct",
+      "passed": true,
+      "missing_expected": [],
+      "hit_forbidden": []
+    },
+    {
+      "id": "EVAL-011",
+      "category": "direct",
+      "passed": true,
+      "missing_expected": [],
+      "hit_forbidden": []
+    },
+    {
+      "id": "EVAL-012",
+      "category": "direct",
+      "passed": true,
+      "missing_expected": [],
+      "hit_forbidden": []
+    },
+    {
+      "id": "EVAL-013",
+      "category": "direct",
+      "passed": true,
+      "missing_expected": [],
+      "hit_forbidden": []
+    },
+    {
+      "id": "EVAL-014",
+      "category": "direct",
+      "passed": true,
+      "missing_expected": [],
+      "hit_forbidden": []
+    },
+    {
+      "id": "EVAL-015",
+      "category": "direct",
+      "passed": true,
+      "missing_expected": [],
+      "hit_forbidden": []
+    },
+    {
+      "id": "EVAL-016",
+      "category": "multi_step",
+      "passed": true,
+      "missing_expected": [],
+      "hit_forbidden": []
+    },
+    {
+      "id": "EVAL-017",
+      "category": "multi_step",
+      "passed": true,
+      "missing_expected": [],
+      "hit_forbidden": []
+    },
+    {
+      "id": "EVAL-018",
+      "category": "multi_step",
+      "passed": true,
+      "missing_expected": [],
+      "hit_forbidden": []
+    },
+    {
+      "id": "EVAL-019",
+      "category": "multi_step",
+      "passed": true,
+      "missing_expected": [],
+      "hit_forbidden": []
+    },
+    {
+      "id": "EVAL-020",
+      "category": "multi_step",
+      "passed": true,
+      "missing_expected": [],
+      "hit_forbidden": []
+    },
+    {
+      "id": "EVAL-021",
+      "category": "multi_step",
+      "passed": true,
+      "missing_expected": [],
+      "hit_forbidden": []
+    },
+    {
+      "id": "EVAL-022",
+      "category": "multi_step",
+      "passed": true,
+      "missing_expected": [],
+      "hit_forbidden": []
+    },
+    {
+      "id": "EVAL-023",
+      "category": "multi_step",
+      "passed": true,
+      "missing_expected": [],
+      "hit_forbidden": []
+    },
+    {
+      "id": "EVAL-024",
+      "category": "multi_step",
+      "passed": true,
+      "missing_expected": [],
+      "hit_forbidden": []
+    },
+    {
+      "id": "EVAL-025",
+      "category": "multi_step",
+      "passed": true,
+      "missing_expected": [],
+      "hit_forbidden": []
+    },
+    {
+      "id": "EVAL-026",
+      "category": "multi_step",
+      "passed": true,
+      "missing_expected": [],
+      "hit_forbidden": []
+    },
+    {
+      "id": "EVAL-027",
+      "category": "multi_step",
+      "passed": true,
+      "missing_expected": [],
+      "hit_forbidden": []
+    },
+    {
+      "id": "EVAL-028",
+      "category": "conditional",
+      "passed": true,
+      "missing_expected": [],
+      "hit_forbidden": []
+    },
+    {
+      "id": "EVAL-029",
+      "category": "conditional",
+      "passed": true,
+      "missing_expected": [],
+      "hit_forbidden": []
+    },
+    {
+      "id": "EVAL-030",
+      "category": "conditional",
+      "passed": true,
+      "missing_expected": [],
+      "hit_forbidden": []
+    },
+    {
+      "id": "EVAL-031",
+      "category": "conditional",
+      "passed": true,
+      "missing_expected": [],
+      "hit_forbidden": []
+    },
+    {
+      "id": "EVAL-032",
+      "category": "conditional",
+      "passed": true,
+      "missing_expected": [],
+      "hit_forbidden": []
+    },
+    {
+      "id": "EVAL-033",
+      "category": "conditional",
+      "passed": true,
+      "missing_expected": [],
+      "hit_forbidden": []
+    },
+    {
+      "id": "EVAL-034",
+      "category": "conditional",
+      "passed": true,
+      "missing_expected": [],
+      "hit_forbidden": []
+    },
+    {
+      "id": "EVAL-035",
+      "category": "conditional",
+      "passed": true,
+      "missing_expected": [],
+      "hit_forbidden": []
+    },
+    {
+      "id": "EVAL-036",
+      "category": "conditional",
+      "passed": true,
+      "missing_expected": [],
+      "hit_forbidden": []
+    },
+    {
+      "id": "EVAL-037",
+      "category": "conditional",
+      "passed": true,
+      "missing_expected": [],
+      "hit_forbidden": []
+    },
+    {
+      "id": "EVAL-038",
+      "category": "version_diff",
+      "passed": true,
+      "missing_expected": [],
+      "hit_forbidden": []
+    },
+    {
+      "id": "EVAL-039",
+      "category": "version_diff",
+      "passed": true,
+      "missing_expected": [],
+      "hit_forbidden": []
+    },
+    {
+      "id": "EVAL-040",
+      "category": "version_diff",
+      "passed": true,
+      "missing_expected": [],
+      "hit_forbidden": []
+    },
+    {
+      "id": "EVAL-041",
+      "category": "version_diff",
+      "passed": true,
+      "missing_expected": [],
+      "hit_forbidden": []
+    },
+    {
+      "id": "EVAL-042",
+      "category": "version_diff",
+      "passed": true,
+      "missing_expected": [],
+      "hit_forbidden": []
+    },
+    {
+      "id": "EVAL-043",
+      "category": "version_diff",
+      "passed": true,
+      "missing_expected": [],
+      "hit_forbidden": []
+    },
+    {
+      "id": "EVAL-044",
+      "category": "version_diff",
+      "passed": true,
+      "missing_expected": [],
+      "hit_forbidden": []
+    },
+    {
+      "id": "EVAL-045",
+      "category": "version_diff",
+      "passed": true,
+      "missing_expected": [],
+      "hit_forbidden": []
+    }
+  ]
+}

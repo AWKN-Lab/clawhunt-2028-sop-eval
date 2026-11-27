@@ -1,0 +1,26 @@
+# 验收证据（#2028，S5-EVAL-020）
+
+实测环境：Python 3.12.3，pytest 9.2.0（setup.sh 首次运行建本地 .venv 安装）。
+
+## AC 逐条实测
+
+1. cases.jsonl 恰有 45 条，4 类分布与说明一致（统计脚本输出）——`python3 scripts/stats.py`：直接查询 15（33.3%）、多步骤流程 12（26.7%）、条件分支 10（22.2%）、版本差异 8（17.8%），合计 45，输出“分布与说明一致”。
+2. eval-lint 与 eval-pii-scan 均通过（命令输出）——`python3 scripts/eval_lint.py` 输出 EVAL-LINT: PASS；`python3 scripts/eval_pii_scan.py` 输出 EVAL-PII-SCAN: PASS。
+3. 8 条版本差异用例都把旧版本内容写入 forbidden_points（脚本检查）——`check_version_forbidden` 对 8 条版本差异用例逐条核对：forbidden_points 均含“旧版本”标记与“已废止”，EVAL-038 至 EVAL-045 全过；去掉标记的反向用例被检查拦下。
+4. 用 echo mock 跑通 eval-run 并生成报告——`python3 scripts/eval_run.py`：EVAL-RUN: 45 / 45 通过，通过率 100.0%；报告 reports/eval-report.json 与 reports/eval-report.md。
+
+## 测试与变异自证
+
+- pytest：29 passed（AC1 5 项、AC2 6 项、AC3 5 项、AC4 5 项、通用 8 项），见 evidence/pytest-20261127.log。
+- 变异自证：MUTATION CHECK: PASS（见 evidence/mutation-20261127.log）：
+  - M1 分布计数把版本差异并入直接查询后，AC1 测试 2 项变红；
+  - M2 版本 forbidden 检查被跳过后，AC3 测试 1 项变红；
+  - M3 评分恒通过后，AC4 测试 1 项变红；
+  - 原文件 SHA256 未变，重跑 29 passed。
+- 一键复跑：bash setup.sh 实测 SELFTEST: PASS（见 evidence/selftest-setup-sh-20261127.log）。
+- MANIFEST：37 个文件，sha256sum -c 全 OK（MANIFEST 自身、evidence 日志、reports 输出不进清单）。
+
+## 实测修掉的问题
+
+1. 变异脚本临时目录 bug（真实故障，已修）：TMPDIR 环境变量为空时 `Path("")` 等于当前目录，变异临时目录建进仓内又被递归复制，文件名过长报错。改为空字符串按未设置处理，改用家目录 ~/.cache/clawhunt-tmp；修后三相变异全过。
+2. 本机系统 Python 无 pytest：setup.sh 按设计建本地 .venv 并安装 pytest 9.2.0 后跑通；样品本身只用标准库。

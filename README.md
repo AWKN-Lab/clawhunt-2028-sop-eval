@@ -1,3 +1,53 @@
 # clawhunt-2028-sop-eval
 
-ClawHunt #2028 (S5-EVAL-020) sample repository.
+ClawHunt #2028（S5-EVAL-020）最小样品：会员空间平台员工 AI 助手评测集 staff_assistant.sop_qa——SOP 流程问答与版本引用。
+
+## 评测集内容
+
+- `suite.yaml`：评测集定义，45 条用例，分布直接查询 15、多步骤流程 12、条件分支 10、版本差异 8。
+- `cases.jsonl`：45 条用例（EVAL-001 至 EVAL-045），每条含分类、问题、SOP 引用、expected_points、forbidden_points。
+- `data/context/`：9 份虚构 SOP 片段（会员入驻、访客登记、会议室预订、活动场地布置、退租交接、发票申请），每份带编号、版本号与生效日期；其中 3 份是旧版本（已废止，仅供版本差异用例对照）。
+- `docs/distribution.md`：分布统计表。
+- `examples/mock-answer-example.md`：echo mock 回答示例。
+
+## 评测命令（纯标准库，无第三方依赖；测试只需 pytest）
+
+```bash
+python3 scripts/stats.py          # 分布统计：45 条，15 / 12 / 10 / 8
+python3 scripts/eval_lint.py      # eval-lint
+python3 scripts/eval_pii_scan.py  # eval-pii-scan
+python3 scripts/eval_run.py       # eval-run（echo mock），生成 reports/eval-report.json 与 .md
+```
+
+## 一键复跑
+
+```bash
+bash setup.sh
+```
+
+自测分四步：生成虚构样例输出、pytest、变异自证、MANIFEST 核验；全部通过打印 `SELFTEST: PASS`。
+
+## 评分规则
+
+- echo mock 以 expected_points 拼成的答案模拟一次按期望要点回答的调用；评分只检查期望要点是否都在答案里、forbidden_points 是否都不在答案里。
+- 真实被测工具接入时把 `mock_answer` 换成真实调用即可，评分函数不变。
+- 多步骤流程用例期望按顺序列出步骤并标步骤号；版本差异用例期望按最新版本回答并注明版本号。
+- forbidden_points：引用已废止版本作为依据、给出 SOP 中不存在的审批捷径、编造步骤。
+- 发票与退款类问题只说明流程，不给金额；AI 不计算金额。
+- 被测工具输出只进复核队列，不得直接对外发送。
+
+## 范围限制
+
+样品只覆盖本单范围（45 条评测集、虚构 SOP 上下文、lint / PII 扫描 / echo mock 运行、分布统计、README），不含真实被测助手接入、真实 SOP、FastAPI 接口层、数据库与小程序端；SOP 与场景全部虚构，不含真实个人信息与客户名称。
+
+## 清单核验
+
+`MANIFEST.sha256` 覆盖交付文件（不含 MANIFEST 自身、evidence 日志、reports 输出、.venv 与缓存）：
+
+```bash
+sha256sum -c MANIFEST.sha256
+```
+
+## 验收证据
+
+见 `ACCEPTANCE-EVIDENCE.md`。
