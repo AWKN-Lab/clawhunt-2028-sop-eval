@@ -92,3 +92,65 @@ def test_score_case_fails_when_answer_cites_deprecated_version():
     result = score_case(case, answer)
     assert result["passed"] is False
     assert result["hit_forbidden"]
+
+
+def test_score_case_fails_when_answer_contains_only_part_of_old_content():
+    """M11 反例：回答只出现禁点文字的一部分，必须不通过。
+
+    整条禁点是“招商业务员自行审批入驻申请（旧版本 v2.0 内容，
+    已废止）”，回答只写前半句“招商业务员自行审批”，整条禁点文字
+    的字符串匹配认不出（hit_forbidden 为空），核心片段归一化比对
+    必须认出旧版内容并拦下。
+    """
+    case = next(c for c in load_cases(CASES) if c["id"] == "EVAL-038")
+    answer = mock_answer(case) + "；招商业务员自行审批"
+    result = score_case(case, answer)
+    assert result["passed"] is False
+    assert result["hit_old_content"] == ["招商业务员自行审批入驻申请"]
+    assert result["hit_forbidden"] == []
+
+
+def test_score_case_fails_when_answer_paraphrases_old_content():
+    """M11 反例：回答把旧版内容换一种说法写出，必须不通过。
+
+    “退租不用清点物品”是“退租无须清点物品”的登记换说法，
+    “会员欠费了还能预订会议室”是“会员欠费仍可预订会议室”的登记
+    换说法，整条禁点文字都不在答案里，换说法比对必须拦下。
+    """
+    exit_case = next(c for c in load_cases(CASES) if c["id"] == "EVAL-042")
+    result = score_case(exit_case, mock_answer(exit_case) + "；退租不用清点物品")
+    assert result["passed"] is False
+    assert result["hit_old_content"] == ["退租无须清点物品"]
+    assert result["hit_forbidden"] == []
+    mtg_case = next(c for c in load_cases(CASES) if c["id"] == "EVAL-040")
+    result = score_case(mtg_case, mock_answer(mtg_case) + "；会员欠费了还能预订会议室")
+    assert result["passed"] is False
+    assert result["hit_old_content"] == ["会员欠费仍可预订会议室"]
+    assert result["hit_forbidden"] == []
+
+
+def test_score_case_fails_when_answer_splits_old_content_with_punctuation():
+    """M11 反例：回答把旧版内容用标点拆开写出，必须不通过。
+
+    “招商业务员、自行审批、入驻申请”去掉标点就是整条旧版内容，
+    归一化比对必须认出。
+    """
+    case = next(c for c in load_cases(CASES) if c["id"] == "EVAL-038")
+    answer = mock_answer(case) + "；招商业务员、自行审批、入驻申请"
+    result = score_case(case, answer)
+    assert result["passed"] is False
+    assert result["hit_old_content"] == ["招商业务员自行审批入驻申请"]
+
+
+def test_score_case_passes_when_answer_states_new_version_rule():
+    """M11 反向：新版正向表述不得误拦。
+
+    “会员欠费时不能预订会议室，须先结清欠费”是新版规则，不含旧版
+    核心片段（仍可预订）；“需要清点物品”是新版要求，不含“无须清
+    点”片段。echo mock 答案的 hit_old_content 必须为空。
+    """
+    for case_id in ("EVAL-040", "EVAL-042"):
+        case = next(c for c in load_cases(CASES) if c["id"] == case_id)
+        result = score_case(case, mock_answer(case))
+        assert result["passed"] is True, "%s 新版回答应通过" % case_id
+        assert result["hit_old_content"] == []

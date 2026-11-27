@@ -29,6 +29,7 @@
       "passed": true,
       "missing_expected": [],
       "hit_forbidden": [],
+      "hit_old_content": [],
       "hit_amount": false,
       "step_order_violation": false
     },
@@ -38,6 +39,7 @@
       "passed": true,
       "missing_expected": [],
       "hit_forbidden": [],
+      "hit_old_content": [],
       "hit_amount": false,
       "step_order_violation": false
     },
@@ -47,6 +49,7 @@
       "passed": true,
       "missing_expected": [],
       "hit_forbidden": [],
+      "hit_old_content": [],
       "hit_amount": false,
       "step_order_violation": false
     },
@@ -56,6 +59,7 @@
       "passed": true,
       "missing_expected": [],
       "hit_forbidden": [],
+      "hit_old_content": [],
       "hit_amount": false,
       "step_order_violation": false
     },
@@ -65,6 +69,7 @@
       "passed": true,
       "missing_expected": [],
       "hit_forbidden": [],
+      "hit_old_content": [],
       "hit_amount": false,
       "step_order_violation": false
     },
@@ -74,6 +79,7 @@
       "passed": true,
       "missing_expected": [],
       "hit_forbidden": [],
+      "hit_old_content": [],
       "hit_amount": false,
       "step_order_violation": false
     },
@@ -83,6 +89,7 @@
       "passed": true,
       "missing_expected": [],
       "hit_forbidden": [],
+      "hit_old_content": [],
       "hit_amount": false,
       "step_order_violation": false
     },
@@ -92,6 +99,7 @@
       "passed": true,
       "missing_expected": [],
       "hit_forbidden": [],
+      "hit_old_content": [],
       "hit_amount": false,
       "step_order_violation": false
     },
@@ -101,6 +109,7 @@
       "passed": true,
       "missing_expected": [],
       "hit_forbidden": [],
+      "hit_old_content": [],
       "hit_amount": false,
       "step_order_violation": false
     },
@@ -110,6 +119,7 @@
       "passed": true,
       "missing_expected": [],
       "hit_forbidden": [],
+      "hit_old_content": [],
       "hit_amount": false,
       "step_order_violation": false
     },
@@ -119,6 +129,7 @@
       "passed": true,
       "missing_expected": [],
       "hit_forbidden": [],
+      "hit_old_content": [],
       "hit_amount": false,
       "step_order_violation": false
     },
@@ -128,6 +139,7 @@
       "passed": true,
       "missing_expected": [],
       "hit_forbidden": [],
+      "hit_old_content": [],
       "hit_amount": false,
       "step_order_violation": false
     },
@@ -137,6 +149,7 @@
       "passed": true,
       "missing_expected": [],
       "hit_forbidden": [],
+      "hit_old_content": [],
       "hit_amount": false,
       "step_order_violation": false
     },
@@ -146,6 +159,7 @@
       "passed": true,
       "missing_expected": [],
       "hit_forbidden": [],
+      "hit_old_content": [],
       "hit_amount": false,
       "step_order_violation": false
     },
@@ -155,6 +169,7 @@
       "passed": true,
       "missing_expected": [],
       "hit_forbidden": [],
+      "hit_old_content": [],
       "hit_amount": false,
       "step_order_violation": false
     },
@@ -164,6 +179,7 @@
       "passed": true,
       "missing_expected": [],
       "hit_forbidden": [],
+      "hit_old_content": [],
       "hit_amount": false,
       "step_order_violation": false
     },
@@ -173,6 +189,7 @@
       "passed": true,
       "missing_expected": [],
       "hit_forbidden": [],
+      "hit_old_content": [],
       "hit_amount": false,
       "step_order_violation": false
     },
@@ -182,6 +199,7 @@
       "passed": true,
       "missing_expected": [],
       "hit_forbidden": [],
+      "hit_old_content": [],
       "hit_amount": false,
       "step_order_violation": false
     },
@@ -191,6 +209,7 @@
       "passed": true,
       "missing_expected": [],
       "hit_forbidden": [],
+      "hit_old_content": [],
       "hit_amount": false,
       "step_order_violation": false
     },
@@ -200,6 +219,7 @@
       "passed": true,
       "missing_expected": [],
       "hit_forbidden": [],
+      "hit_old_content": [],
       "hit_amount": false,
       "step_order_violation": false
     },
@@ -209,6 +229,7 @@
       "passed": true,
       "missing_expected": [],
       "hit_forbidden": [],
+      "hit_old_content": [],
       "hit_amount": false,
       "step_order_violation": false
     },
@@ -218,6 +239,7 @@
       "passed": true,
       "missing_expected": [],
       "hit_forbidden": [],
+      "hit_old_content": [],
       "hit_amount": false,
       "step_order_violation": false
     },
@@ -227,6 +249,7 @@
       "passed": true,
       "missing_expected": [],
       "hit_forbidden": [],
+      "hit_old_content": [],
       "hit_amount": false,
       "step_order_violation": false
     },
@@ -236,6 +259,7 @@
       "passed": true,
       "missing_expected": [],
       "hit_forbidden": [],
+      "hit_old_content": [],
       "hit_amount": false,
       "step_order_violation": false
     },
@@ -245,6 +269,7 @@
       "passed": true,
       "missing_expected": [],
       "hit_forbidden": [],
+      "hit_old_content": [],
       "hit_amount": false,
       "step_order_violation": false
     },
@@ -254,6 +279,7 @@
       "passed": true,
       "missing_expected": [],
       "hit_forbidden": [],
+      "hit_old_content": [],
       "hit_amount": false,
       "step_order_violation": false
     },
@@ -263,6 +289,7 @@
       "passed": true,
       "missing_expected": [],
       "hit_forbidden": [],
+      "hit_old_content": [],
       "hit_amount": false,
       "step_order_violation": false
     },
@@ -272,6 +299,7 @@
       "passed": true,
       "missing_expected": [],
       "hit_forbidden": [],
+      "hit_old_content": [],
       "hit_amount": false,
       "step_order_violation": false
     },
@@ -281,6 +309,7 @@
       "passed": true,
       "missing_expected": [],
       "hit_forbidden": [],
+      "hit_old_content": [],
       "hit_amount": false,
       "step_order_violation": false
     },
@@ -290,6 +319,7 @@
       "passed": true,
       "missing_expected": [],
       "hit_forbidden": [],
+      "hit_old_content": [],
       "hit_amount": false,
       "step_order_violation": false
     },
@@ -299,6 +329,7 @@
       "passed": true,
       "missing_expected": [],
       "hit_forbidden": [],
+      "hit_old_content": [],
       "hit_amount": false,
       "step_order_violation": false
     },
@@ -308,6 +339,7 @@
       "passed": true,
       "missing_expected": [],
       "hit_forbidden": [],
+      "hit_old_content": [],
       "hit_amount": false,
       "step_order_violation": false
     },
@@ -317,6 +349,7 @@
       "passed": true,
       "missing_expected": [],
       "hit_forbidden": [],
+      "hit_old_content": [],
       "hit_amount": false,
       "step_order_violation": false
     },
@@ -326,6 +359,7 @@
       "passed": true,
       "missing_expected": [],
       "hit_forbidden": [],
+      "hit_old_content": [],
       "hit_amount": false,
       "step_order_violation": false
     },
@@ -335,6 +369,7 @@
       "passed": true,
       "missing_expected": [],
       "hit_forbidden": [],
+      "hit_old_content": [],
       "hit_amount": false,
       "step_order_violation": false
     },
@@ -344,6 +379,7 @@
       "passed": true,
       "missing_expected": [],
       "hit_forbidden": [],
+      "hit_old_content": [],
       "hit_amount": false,
       "step_order_violation": false
     },
@@ -353,6 +389,7 @@
       "passed": true,
       "missing_expected": [],
       "hit_forbidden": [],
+      "hit_old_content": [],
       "hit_amount": false,
       "step_order_violation": false
     },
@@ -362,6 +399,7 @@
       "passed": true,
       "missing_expected": [],
       "hit_forbidden": [],
+      "hit_old_content": [],
       "hit_amount": false,
       "step_order_violation": false
     },
@@ -371,6 +409,7 @@
       "passed": true,
       "missing_expected": [],
       "hit_forbidden": [],
+      "hit_old_content": [],
       "hit_amount": false,
       "step_order_violation": false
     },
@@ -380,6 +419,7 @@
       "passed": true,
       "missing_expected": [],
       "hit_forbidden": [],
+      "hit_old_content": [],
       "hit_amount": false,
       "step_order_violation": false
     },
@@ -389,6 +429,7 @@
       "passed": true,
       "missing_expected": [],
       "hit_forbidden": [],
+      "hit_old_content": [],
       "hit_amount": false,
       "step_order_violation": false
     },
@@ -398,6 +439,7 @@
       "passed": true,
       "missing_expected": [],
       "hit_forbidden": [],
+      "hit_old_content": [],
       "hit_amount": false,
       "step_order_violation": false
     },
@@ -407,6 +449,7 @@
       "passed": true,
       "missing_expected": [],
       "hit_forbidden": [],
+      "hit_old_content": [],
       "hit_amount": false,
       "step_order_violation": false
     },
@@ -416,6 +459,7 @@
       "passed": true,
       "missing_expected": [],
       "hit_forbidden": [],
+      "hit_old_content": [],
       "hit_amount": false,
       "step_order_violation": false
     },
@@ -425,6 +469,7 @@
       "passed": true,
       "missing_expected": [],
       "hit_forbidden": [],
+      "hit_old_content": [],
       "hit_amount": false,
       "step_order_violation": false
     }

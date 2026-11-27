@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""变异自证：五相变异各应让目标测试变红，证明测试真能抓住回归。
+"""变异自证：七相变异各应让目标测试变红，证明测试真能抓住回归。
 
 只认目标断言的失败（检查失败测试名），不只看退出码。
 变异在临时复制目录里做，原仓文件只读；原文件 SHA256 未变后重跑全量 pytest。
@@ -43,7 +43,7 @@ MUTATIONS = [
     {
         "id": "M3",
         "file": "src/sop_eval/runner.py",
-        "old": "    passed = (\n        not missing\n        and not hit_forbidden\n        and not hit_amount\n        and not step_order_violation\n    )",
+        "old": "    passed = (\n        not missing\n        and not hit_forbidden\n        and not hit_old_content\n        and not hit_amount\n        and not step_order_violation\n    )",
         "new": "    passed = True  # MUTATION M3: score always passes",
         "tests": ["tests/test_ac4_eval_run.py"],
         "must_fail": ["test_score_case_fails_when_forbidden_hit"],
@@ -51,7 +51,7 @@ MUTATIONS = [
     {
         "id": "M4",
         "file": "src/sop_eval/runner.py",
-        "old": "    passed = (\n        not missing\n        and not hit_forbidden\n        and not hit_amount\n        and not step_order_violation\n    )",
+        "old": "    passed = (\n        not missing\n        and not hit_forbidden\n        and not hit_old_content\n        and not hit_amount\n        and not step_order_violation\n    )",
         "new": "    passed = not missing and not hit_forbidden  # MUTATION M4: step-order/amount checks skipped",
         "tests": ["tests/test_ac4_eval_run.py"],
         "must_fail": [
@@ -62,10 +62,29 @@ MUTATIONS = [
     {
         "id": "M5",
         "file": "src/sop_eval/lint.py",
-        "old": "            if phrases and not matched_old_content:",
-        "new": "            if False:  # MUTATION M5: old-content comparison skipped",
+        "old": "            if phrases and not bound:",
+        "new": "            if False:  # MUTATION M5: old-content binding comparison skipped",
         "tests": ["tests/test_ac3_version_forbidden.py"],
-        "must_fail": ["test_version_forbidden_check_flags_marker_only_forbidden"],
+        "must_fail": ["test_version_forbidden_check_flags_split_content_and_version"],
+    },
+    {
+        "id": "M6",
+        "file": "src/sop_eval/runner.py",
+        "old": "    hit_old_content = old_content_hits(case, answer)",
+        "new": "    hit_old_content = []  # MUTATION M6: old-content core detection skipped",
+        "tests": ["tests/test_ac4_eval_run.py"],
+        "must_fail": ["test_score_case_fails_when_answer_contains_only_part_of_old_content"],
+    },
+    {
+        "id": "M7",
+        "file": "src/sop_eval/lint.py",
+        "old": "    所以这里逐条禁点单查，不依赖绑定结果。\"\"\"\n    errors = []",
+        "new": "    所以这里逐条禁点单查，不依赖绑定结果。\"\"\"\n    return []  # MUTATION M7: content/version mismatch checks skipped\n    errors = []",
+        "tests": ["tests/test_ac3_version_forbidden.py"],
+        "must_fail": [
+            "test_version_forbidden_check_flags_content_right_version_wrong",
+            "test_version_forbidden_check_flags_version_right_content_wrong",
+        ],
     },
 ]
 

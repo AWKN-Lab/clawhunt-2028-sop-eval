@@ -1,0 +1,59 @@
+PY=.venv/bin/python (Python 3.12.3)
+TEST_PY=.venv/bin/python (pytest 9.2.0)
+=== 1/4 生成虚构样例输出（echo mock 跑通 eval-run 并生成报告）===
+EVAL-RUN: 45 / 45 通过，通过率 100.0%
+报告：/home/hatch/workspace/goals/20/hidden_files/bid-optimize-20261127/2028-build/reports/eval-report.json
+报告：/home/hatch/workspace/goals/20/hidden_files/bid-optimize-20261127/2028-build/reports/eval-report.md
+样例输出已生成：reports/eval-report.json、reports/eval-report.md
+=== 2/4 自测 pytest ===
+...............................................                          [100%]
+47 passed in 0.76s
+=== 3/4 变异自证（应 MUTATION CHECK: PASS）===
+M1 PASS：目标测试变红（test_distribution_matches_spec、test_stats_script_matches_spec）
+M2 PASS：目标测试变红（test_version_forbidden_check_flags_missing_marker）
+M3 PASS：目标测试变红（test_score_case_fails_when_forbidden_hit）
+M4 PASS：目标测试变红（test_score_case_fails_when_answer_steps_out_of_order、test_score_case_fails_when_answer_contains_amount）
+M5 PASS：目标测试变红（test_version_forbidden_check_flags_split_content_and_version）
+M6 PASS：目标测试变红（test_score_case_fails_when_answer_contains_only_part_of_old_content）
+M7 PASS：目标测试变红（test_version_forbidden_check_flags_content_right_version_wrong、test_version_forbidden_check_flags_version_right_content_wrong）
+原文件 SHA256 未变，重跑 pytest 全过
+MUTATION CHECK: PASS
+=== 4/4 核对 MANIFEST ===
+.github/workflows/ci.yml: OK
+ACCEPTANCE-EVIDENCE.md: OK
+README.md: OK
+cases.jsonl: OK
+data/context/SOP-EVT-004-v1.0.md: OK
+data/context/SOP-EXIT-005-v1.1-old.md: OK
+data/context/SOP-EXIT-005-v1.2.md: OK
+data/context/SOP-INV-006-v1.5.md: OK
+data/context/SOP-MEM-001-v2.0-old.md: OK
+data/context/SOP-MEM-001-v2.1.md: OK
+data/context/SOP-MTG-003-v1.4-old.md: OK
+data/context/SOP-MTG-003-v2.0.md: OK
+data/context/SOP-VIS-002-v1.3.md: OK
+docs/distribution.md: OK
+examples/mock-answer-example.md: OK
+requirements.txt: OK
+scripts/build_cases.py: OK
+scripts/eval_lint.py: OK
+scripts/eval_pii_scan.py: OK
+scripts/eval_run.py: OK
+scripts/generate_sample.py: OK
+scripts/make_manifest.py: OK
+scripts/mutation_check.py: OK
+scripts/stats.py: OK
+setup.sh: OK
+src/sop_eval/__init__.py: OK
+src/sop_eval/cases.py: OK
+src/sop_eval/lint.py: OK
+src/sop_eval/pii.py: OK
+src/sop_eval/runner.py: OK
+suite.yaml: OK
+tests/conftest.py: OK
+tests/test_ac1_count_distribution.py: OK
+tests/test_ac2_lint_pii.py: OK
+tests/test_ac3_version_forbidden.py: OK
+tests/test_ac4_eval_run.py: OK
+tests/test_general.py: OK
+SELFTEST: PASS
